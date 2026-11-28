@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Backup6</string>
+    <string name="tagline">Coffre chiffré 6 modules &amp; Root</string>
+    <string name="nav_home">Coffre</string>
+    <string name="nav_backup">Sauvegarder</string>
+    <string name="nav_restore">Restaurer</string>
+    <string name="nav_permissions">Accès</string>
+    <string name="nav_settings">Réglages</string>
+    <string name="channel_backup_progress_name">Progression Sauvegarde &amp; Restauration</string>
+    <string name="channel_backup_progress_desc">Affiche la progression en direct de l’archive chiffrée et de la restauration par module.</string>
+    <string name="module_media_title">Photos &amp; Vidéos</string>
+    <string name="module_media_subtitle">Incrémental SHA-256 via MediaStore</string>
+    <string name="module_apps_title">Applications</string>
+    <string name="module_apps_subtitle">APK + Splits, Données d’app avec Root</string>
+    <string name="module_calllog_title">Journal d’appels</string>
+    <string name="module_calllog_subtitle">Historique JSON &amp; CSV</string>
+    <string name="module_contacts_title">Contacts</string>
+    <string name="module_contacts_subtitle">VCF + JSON avec dédoublonnage</string>
+    <string name="module_settings_title">Paramètres système</string>
+    <string name="module_settings_subtitle">System, Global, Secure &amp; Wi-Fi (Root)</string>
+    <string name="module_sms_title">Messages SMS</string>
+    <string name="module_sms_subtitle">Archive &amp; restauration XML / JSON</string>
+    <string name="status_idle">Prêt</string>
+    <string name="status_ok">Sauvegardé</string>
+    <string name="status_partial">Partiel</string>
+    <string name="status_error">Erreur</string>
+    <string name="never_backed_up">Jamais sauvegardé</string>
+    <string name="action_backup_now">Sauvegarder</string>
+    <string name="action_restore">Restaurer</string>
+    <string name="action_resume">Reprendre</string>
+    <string name="action_cancel">Annuler</string>
+</resources>

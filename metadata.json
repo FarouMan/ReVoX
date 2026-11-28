@@ -1,0 +1,6 @@
+{
+  "name": "Backup6",
+  "description": "Sauvegarde et restauration complète sur Android (Photos/Vidéos, Applications + données root, Journal d'appels, Contacts, Paramètres système + Wi-Fi root, SMS) avec chiffrement AES-256-GCM, ZIP manifest.json, SAF/USB et Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
